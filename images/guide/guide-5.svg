@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-label="Text field with a typing badge"><style>.s-line{ stroke: #cfd5cf; }.s-fg{ stroke: #1b2124; }.s-muted{ stroke: #5b676c; }.s-accent{ stroke: #b8661a; }.s-select{ stroke: #2f6fd6; }.s-grab{ stroke: #d9822b; }.f-quad{ fill: #d9dfd9; }.f-surface{ fill: #ffffff; }.f-sunk{ fill: #e9ece7; }.f-fg{ fill: #1b2124; }.f-muted{ fill: #5b676c; }.f-accent{ fill: #b8661a; }.f-select{ fill: #2f6fd6; }.f-grab{ fill: #d9822b; }.f-none{ fill: none; }text{ font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace; font-size: 11px; }.t-body{ font-family: "Barlow", "Segoe UI", system-ui, sans-serif; font-size: 12px; }</style><rect width="280" height="150" fill="#ffffff"/>
+              <rect x="10" y="10" width="260" height="130" rx="8" class="f-sunk s-line"/>
+              <rect x="112" y="20" width="148" height="24" rx="12" class="f-select"/>
+              <text x="186" y="36" text-anchor="middle" fill="#ffffff" class="t-body">⌨ Typing here · Esc to stop</text>
+              <rect x="30" y="74" width="220" height="32" rx="6" class="f-surface s-select" stroke-width="1.5"/>
+              <text x="42" y="95" class="f-fg" style="font-size:13px">Kuban 1943</text>
+              <rect x="122" y="81" width="2" height="18" class="f-fg"/>
+            </svg>

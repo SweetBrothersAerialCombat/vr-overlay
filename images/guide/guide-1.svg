@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="170" viewBox="0 0 280 170" role="img" aria-label="A page with two buttons; the gaze ring sits on the accept button"><style>.s-line{ stroke: #cfd5cf; }.s-fg{ stroke: #1b2124; }.s-muted{ stroke: #5b676c; }.s-accent{ stroke: #b8661a; }.s-select{ stroke: #2f6fd6; }.s-grab{ stroke: #d9822b; }.f-quad{ fill: #d9dfd9; }.f-surface{ fill: #ffffff; }.f-sunk{ fill: #e9ece7; }.f-fg{ fill: #1b2124; }.f-muted{ fill: #5b676c; }.f-accent{ fill: #b8661a; }.f-select{ fill: #2f6fd6; }.f-grab{ fill: #d9822b; }.f-none{ fill: none; }text{ font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace; font-size: 11px; }.t-body{ font-family: "Barlow", "Segoe UI", system-ui, sans-serif; font-size: 12px; }</style><rect width="280" height="170" fill="#ffffff"/>
+              <rect x="10" y="10" width="260" height="150" rx="8" class="f-sunk s-line"/>
+              <rect x="30" y="30" width="170" height="10" rx="5" class="f-quad"/>
+              <rect x="30" y="50" width="210" height="10" rx="5" class="f-quad"/>
+              <rect x="30" y="70" width="140" height="10" rx="5" class="f-quad"/>
+              <rect x="30" y="108" width="100" height="30" rx="15" class="f-quad"/>
+              <text x="80" y="127" text-anchor="middle" class="f-muted">Reject</text>
+              <rect x="148" y="108" width="100" height="30" rx="15" class="f-accent"/>
+              <text x="198" y="127" text-anchor="middle" fill="#1b2124">Accept</text>
+              <circle cx="206" cy="123" r="11" fill="none" stroke="#ffffff" stroke-width="3"/>
+              <circle cx="206" cy="123" r="13.5" fill="none" stroke="#000000" stroke-opacity="0.55" stroke-width="2"/>
+            </svg>

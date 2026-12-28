@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="160" viewBox="0 0 280 160" role="img" aria-label="Gaze ring over a button"><style>.s-line{ stroke: #cfd5cf; }.s-fg{ stroke: #1b2124; }.s-muted{ stroke: #5b676c; }.s-accent{ stroke: #b8661a; }.s-select{ stroke: #2f6fd6; }.s-grab{ stroke: #d9822b; }.f-quad{ fill: #d9dfd9; }.f-surface{ fill: #ffffff; }.f-sunk{ fill: #e9ece7; }.f-fg{ fill: #1b2124; }.f-muted{ fill: #5b676c; }.f-accent{ fill: #b8661a; }.f-select{ fill: #2f6fd6; }.f-grab{ fill: #d9822b; }.f-none{ fill: none; }text{ font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace; font-size: 11px; }.t-body{ font-family: "Barlow", "Segoe UI", system-ui, sans-serif; font-size: 12px; }</style><rect width="280" height="160" fill="#ffffff"/>
+              <rect x="10" y="10" width="260" height="140" rx="8" class="f-sunk s-line"/>
+              <rect x="30" y="34" width="130" height="10" rx="5" class="f-quad"/>
+              <rect x="30" y="54" width="180" height="10" rx="5" class="f-quad"/>
+              <rect x="150" y="96" width="96" height="30" rx="15" class="f-accent"/>
+              <circle cx="186" cy="111" r="13" fill="none" stroke="#ffffff" stroke-width="3"/>
+              <circle cx="186" cy="111" r="15.5" fill="none" stroke="#000000" stroke-opacity="0.55" stroke-width="2"/>
+              <text x="30" y="122" class="f-muted">gaze ring</text>
+            </svg>

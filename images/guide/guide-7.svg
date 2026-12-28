@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="170" viewBox="0 0 640 170" role="img" aria-label="Three item frames: other items in faint white, the selected one in blue, the grabbed one in orange"><style>.s-line{ stroke: #cfd5cf; }.s-fg{ stroke: #1b2124; }.s-muted{ stroke: #5b676c; }.s-accent{ stroke: #b8661a; }.s-select{ stroke: #2f6fd6; }.s-grab{ stroke: #d9822b; }.f-quad{ fill: #d9dfd9; }.f-surface{ fill: #ffffff; }.f-sunk{ fill: #e9ece7; }.f-fg{ fill: #1b2124; }.f-muted{ fill: #5b676c; }.f-accent{ fill: #b8661a; }.f-select{ fill: #2f6fd6; }.f-grab{ fill: #d9822b; }.f-none{ fill: none; }text{ font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace; font-size: 11px; }.t-body{ font-family: "Barlow", "Segoe UI", system-ui, sans-serif; font-size: 12px; }</style><rect width="640" height="170" fill="#ffffff"/>
+            <rect x="20" y="40" width="170" height="100" rx="4" class="f-quad" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+            <rect x="20" y="40" width="170" height="100" rx="4" class="f-none s-muted" stroke-width="1" stroke-dasharray="3 3"/>
+            <text x="105" y="95" text-anchor="middle" class="f-muted">hud</text>
+            <text x="105" y="162" text-anchor="middle" class="f-muted">other items</text>
+            <rect x="235" y="40" width="170" height="100" rx="4" class="f-quad s-select" stroke-width="4"/>
+            <rect x="235" y="18" width="170" height="18" rx="3" class="f-select"/>
+            <text x="320" y="31" text-anchor="middle" fill="#ffffff" style="font-size:9.5px" textLength="160" lengthAdjust="spacingAndGlyphs">2/3 main · ←/→ choose · Enter move</text>
+            <text x="320" y="162" text-anchor="middle" class="f-select">selected</text>
+            <rect x="450" y="40" width="170" height="100" rx="4" class="f-quad s-grab" stroke-width="4"/>
+            <rect x="450" y="18" width="170" height="18" rx="3" class="f-grab"/>
+            <text x="535" y="31" text-anchor="middle" fill="#1b2124" style="font-size:9.5px" textLength="160" lengthAdjust="spacingAndGlyphs">arrows · Shift+↑/↓ distance · +/−</text>
+            <text x="535" y="162" text-anchor="middle" class="f-grab">grabbed</text>
+          </svg>
