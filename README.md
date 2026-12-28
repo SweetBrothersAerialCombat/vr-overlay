@@ -1,6 +1,6 @@
 # Askeborg VR Overlay
 
-An overlay for VR flight sims on Windows (OpenXR). It shows web pages as panels in the cockpit, and you can use them without taking the headset off.
+An overlay for VR flight sims on Windows, for SteamVR and OpenXR games. It shows web pages as panels in the cockpit, and you can use them without taking the headset off.
 
 **[Download](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest)** · **[swebro.com](https://www.swebro.com)** · **[Discord](https://discord.gg/uX4tx2kNBy)**
 
