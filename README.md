@@ -2,7 +2,7 @@
 
 An overlay for VR flight sims on Windows, for SteamVR and OpenXR games. It shows web pages as panels in the cockpit, and you can use them without taking the headset off.
 
-**[Download](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest)** · **[swebro.com](https://www.swebro.com)** · **[Discord](https://discord.gg/uX4tx2kNBy)**
+**[Download](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest)** · **[User guide](GUIDE.md)** · **[swebro.com](https://www.swebro.com)** · **[Discord](https://discord.gg/uX4tx2kNBy)**
 
 ![IL-2's hangar in VR, with a small instrument panel floating above the plane](images/panel-in-vr.jpg)
 
@@ -28,4 +28,4 @@ Get `AskeborgVrOverlay-<version>.msi` from the [newest release](https://github.c
 
 Find our servers and pilots at [www.swebro.com](https://www.swebro.com), and join us on [Discord](https://discord.gg/uX4tx2kNBy) for help or to fly together.
 
-This repository holds only the releases.
+This repository holds only the releases and the user guide.
